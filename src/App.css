@@ -1,0 +1,104 @@
+/* App.css - Main Application Styles */
+
+/* Page Loader */
+.page-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: var(--color-bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.loader-content {
+  text-align: center;
+}
+
+.loader-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-bottom: 3rem;
+}
+
+.loader-text {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  color: var(--color-text-primary);
+}
+
+.loader-dot {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--color-accent);
+}
+
+.loader-studio {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  color: var(--color-text-muted);
+  margin-left: 0.5rem;
+}
+
+.loader-bar {
+  width: 200px;
+  height: 2px;
+  background: var(--color-accent);
+  transform-origin: left;
+  margin: 0 auto;
+}
+
+/* App Container */
+.app {
+  min-height: 100vh;
+  background: var(--color-bg-primary);
+}
+
+/* Main Content */
+.main-content {
+  overflow-x: hidden;
+}
+
+/* Responsive Loader */
+@media (max-width: 768px) {
+  .loader-text {
+    font-size: 2rem;
+  }
+  
+  .loader-dot {
+    font-size: 2.5rem;
+  }
+  
+  .loader-studio {
+    font-size: 0.7rem;
+  }
+  
+  .loader-bar {
+    width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .loader-text {
+    font-size: 1.75rem;
+  }
+  
+  .loader-studio {
+    font-size: 0.6rem;
+    display: none;
+  }
+  
+  .loader-bar {
+    width: 120px;
+  }
+}
+

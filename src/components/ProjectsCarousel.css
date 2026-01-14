@@ -1,0 +1,369 @@
+/* Projects Carousel Styles */
+.projects-carousel-section {
+  padding: var(--spacing-xl) 0;
+  background: var(--color-bg-primary);
+  overflow: hidden;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1400px;
+  margin: 0 auto var(--spacing-lg);
+  padding: 0 var(--spacing-md);
+}
+
+.projects-header-content {
+  max-width: 600px;
+}
+
+.section-subtitle {
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+}
+
+.accent-line {
+  width: 60px;
+  height: 1px;
+  background: var(--color-accent);
+}
+
+.projects-navigation {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: var(--color-text-secondary);
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+
+.nav-btn-line {
+  width: 20px;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav-btn:hover .nav-btn-line {
+  width: 30px;
+}
+
+.prev-btn .nav-btn-line {
+  transform: rotate(180deg);
+}
+
+.next-btn:hover .nav-btn-line {
+  transform: translateX(5px) rotate(0deg);
+}
+
+/* Swiper Container */
+.projects-swiper-container {
+  position: relative;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 calc(var(--spacing-md) - 15px);
+}
+
+.projects-swiper {
+  padding: 2rem 0;
+  overflow: visible;
+}
+
+.project-slide {
+  height: auto;
+}
+
+/* Project Card */
+.project-card {
+  position: relative;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card.active {
+  transform: scale(1.02);
+}
+
+.project-image-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.1);
+}
+
+/* Project Overlay */
+.project-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(26, 26, 26, 0.1) 0%,
+    rgba(26, 26, 26, 0.6) 50%,
+    rgba(26, 26, 26, 0.9) 100%
+  );
+  opacity: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  transition: opacity 0.5s ease;
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.overlay-content {
+  transform: translateY(20px);
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .overlay-content {
+  transform: translateY(0);
+}
+
+.project-category {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-accent);
+  background: rgba(201, 169, 110, 0.2);
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 2px;
+}
+
+.overlay-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.overlay-location {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 1.5rem;
+}
+
+.overlay-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.5rem;
+  background: white;
+  color: var(--color-text-primary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.overlay-btn:hover {
+  background: var(--color-accent);
+  color: white;
+}
+
+/* Project Info */
+.project-info {
+  padding: 1.5rem 2rem;
+  background: white;
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.project-location {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.project-year {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.project-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.project-link:hover {
+  color: var(--color-accent);
+}
+
+/* Progress Dots */
+.swiper-progress {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 3rem;
+}
+
+.progress-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-text-muted);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.progress-dot.active {
+  background: var(--color-accent);
+  box-shadow: 0 0 10px rgba(201, 169, 110, 0.5);
+}
+
+.progress-dot:hover {
+  background: var(--color-accent-light);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .projects-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  
+  .projects-navigation {
+    align-self: center;
+  }
+  
+  .project-image-container {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-image-container {
+    height: 300px;
+  }
+  
+  .project-info {
+    padding: 1.25rem 1.5rem;
+  }
+  
+  .project-title {
+    font-size: 1.25rem;
+  }
+  
+  .overlay-title {
+    font-size: 1.5rem;
+  }
+  
+  .nav-btn {
+    padding: 0.5rem 1rem;
+  }
+  
+  .nav-btn-label {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-header {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .projects-swiper-container {
+    padding: 0 calc(var(--spacing-sm) - 15px);
+  }
+  
+  .project-image-container {
+    height: 250px;
+  }
+  
+  .project-info {
+    padding: 1rem 1.25rem;
+  }
+  
+  .project-title {
+    font-size: 1.1rem;
+  }
+  
+  .overlay-content {
+    padding: 1.5rem;
+  }
+  
+  .overlay-title {
+    font-size: 1.25rem;
+  }
+}
+

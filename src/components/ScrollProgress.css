@@ -1,0 +1,20 @@
+/* Scroll Progress Indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light));
+  transform-origin: 0%;
+  z-index: 9999;
+  box-shadow: 0 0 10px rgba(201, 169, 110, 0.5);
+}
+
+/* Hide on mobile for better UX */
+@media (max-width: 768px) {
+  .scroll-progress {
+    height: 2px;
+  }
+}
+
